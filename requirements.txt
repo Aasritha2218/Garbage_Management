@@ -1,0 +1,8 @@
+pandas
+requests
+tensorflow
+scikit-learn
+matplotlib
+pillow
+streamlit
+numpy
